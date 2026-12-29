@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: slip-scanner
+    runtime: docker
+    plan: standard          # needs more than 512 MB of memory
+    healthCheckPath: /healthz
+    disk:                   # keeps the public track record across deploys
+      name: data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: DATA_DIR
+        value: /data
+      - key: SCAN_MINUTES
+        value: "15"
+      - key: AI_DAILY_LIMIT
+        value: "100"
+      - key: AI_VISITOR_LIMIT
+        value: "5"
+      - key: ANTHROPIC_API_KEY   # optional: leave empty to use the keyword reader
+        sync: false
