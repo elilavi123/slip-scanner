@@ -7,6 +7,12 @@ Finds correlated 6-pick PrizePicks Power Plays for NBA and NFL. It runs only on 
 2. Right-click `start.command`, then choose Open. If macOS blocks it, allow it under System Settings, Privacy & Security.
 3. Choose NBA or NFL, then **Scan board**. The first scan downloads about 60 MB of box scores.
 
+## Start it (Windows)
+1. Install Python from https://www.python.org/downloads/ and tick **Add python.exe to PATH** in the installer.
+2. Right-click the zip, choose **Extract All**, and open the new folder.
+3. Double-click `start.bat`. If Windows shows a blue warning, choose More info, then Run anyway.
+4. Keep the black window open while you use the app. If the browser doesn't open, go to http://127.0.0.1:8765.
+
 ## Open a slip in PrizePicks
 Log in at app.prizepicks.com in the same browser first. **Open in PrizePicks** checks that all six lines are still live, then opens PrizePicks with the picks loaded. You choose Power Play, check the payout and submit. The app never sees your login. The link format is unofficial and PrizePicks could change it.
 
